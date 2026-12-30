@@ -10,25 +10,7 @@ Học viện Công nghệ Bưu chính Viễn thông - Phân viện Thành phố 
 
 Chọn nhánh RPC của đề. Cài đặt client stub và server stub trao đổi thông điệp qua TCP. Dùng bảng finger của Chord để tra cứu tên dịch vụ, cập nhật địa chỉ khi IP thay đổi và gửi tin qua bản ghi dự phòng khi nút quản lý dừng. Ghi lại đường tra cứu và phản hồi RPC.
 
-[Mã nguồn](Lab02/code/) · [Nhật ký chạy](Lab02/console_trace.txt) · [Bài tập và lời giải](B%C3%A0i%20T%E1%BA%ADp.docx)
-
-<details>
-<summary>Đề bài gốc và tiêu chí chấm · Nhóm 1, dòng 6 trong bảng giao bài</summary>
-
-**Communication & Naming Lab (RPC / DNS)**<br>
-Python / C / Linux CLI (dig, BIND)
-
-Configure a basic RPC client-server stub or test DNS hierarchical zone and record resolution.
-
-RPC stub or DNS zone config, query trace output, short verification summary.
-
-- RPC Stub / DNS Zone Configuration (40%): Correctly configured RPC marshaling stub or DNS resource records (A, NS, CNAME).
-- Resolution & Query Trace Verification (40%): Demonstrated iterative/recursive resolution or end-to-end RPC call trace.
-- Short Lab Summary (20%): Concise explanation of naming/communication behavior observed.
-
-</details>
-
-Nội dung thực hành theo tài liệu Lecture 02, trang 38 của tệp PDF.
+[Mã nguồn](Lab02/code/) · [Nhật ký chạy](Lab02/console_trace.txt) · [Bài tập và lời giải](B%C3%A0i%20T%E1%BA%ADp.pdf)
 
 ## Cài đặt và chạy
 
