@@ -1,0 +1,48 @@
+=== LAB 02: MINI-DHT VA SOCKET ===
+
+1. Tao cac nut DHT giao tiep qua TCP:
+  Nut 8: 127.0.0.1:52941
+  Nut 32: 127.0.0.1:52942
+  Nut 65: 127.0.0.1:52943
+  Nut 108: 127.0.0.1:52944
+  Nut 150: 127.0.0.1:52945
+  Nut 211: 127.0.0.1:52946
+
+2. Finger Table cua nut 8 (Chord, 8 bit):
+  start=  9 -> nut 32
+  start= 10 -> nut 32
+  start= 12 -> nut 32
+  start= 16 -> nut 32
+  start= 24 -> nut 32
+  start= 40 -> nut 65
+  start= 72 -> nut 108
+  start=136 -> nut 150
+
+3. Dang ky ten dich vu, tim kiem va gui tin:
+  Ban ghi luu tai cac nut: [211, 8, 32]
+  [RPC client -> 127.0.0.1:52947] {"action": "MESSAGE", "text": "Xin chao tu client!"}
+  [RPC server] deliver_message: Xin chao tu client!
+  [RPC client <- server] {"status": "OK", "message": "Da nhan tin nhan"}
+  Key=159, nut quan ly=211, duong tim=8 -> 150 -> 211
+  Tim thay dia chi: 127.0.0.1:52947
+
+4. Chuyen dia chi dich vu, dang ky lai va gui tin:
+  Cu:  127.0.0.1:52947
+  Moi: 127.0.0.2:52961
+  [RPC client -> 127.0.0.2:52961] {"action": "MESSAGE", "text": "Tim lai duoc sau khi chuyen dia chi!"}
+  [RPC server] deliver_message: Tim lai duoc sau khi chuyen dia chi!
+  [RPC client <- server] {"status": "OK", "message": "Da nhan tin nhan"}
+  Key=159, nut quan ly=211, duong tim=8 -> 150 -> 211
+  Tim thay dia chi: 127.0.0.2:52961
+
+5. Dung nut DHT quan ly, thu doc qua ban sao du phong:
+  Da dung nut 211
+  [RPC client -> 127.0.0.2:52961] {"action": "MESSAGE", "text": "Gui tin khi nut DHT chinh bi dung!"}
+  [RPC server] deliver_message: Gui tin khi nut DHT chinh bi dung!
+  [RPC client <- server] {"status": "OK", "message": "Da nhan tin nhan"}
+  Key=159, nut quan ly=211, duong tim=fallback
+  Tim thay dia chi: 127.0.0.2:52961
+  Ban ghi duoc doc tu nut: 8
+
+HOAN THANH LAB 02.
+Ghi chu: Day la mo phong Chord voi cac nut duoc cau hinh san.
